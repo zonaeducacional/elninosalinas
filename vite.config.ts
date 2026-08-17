@@ -17,9 +17,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'masked-icon.svg'],
       manifest: {
-        name: 'Clima Quest: El Niño',
-        short_name: 'Clima Quest',
-        description: 'Educação climática gamificada sobre o El Niño',
+        name: 'Monitor Salinas',
+        short_name: 'Monitor Salinas',
+        description: 'Painel meteorológico e climático de Salinas da Margarida',
         theme_color: '#0f172a',
         background_color: '#0f172a',
         display: 'standalone',

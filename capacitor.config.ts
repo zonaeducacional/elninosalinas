@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'br.com.climaquest',
-  appName: 'Clima Quest',
+  appName: 'Monitor Salinas',
   webDir: 'dist'
 };
 
